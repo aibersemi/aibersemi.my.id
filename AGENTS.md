@@ -4,8 +4,17 @@ You are the **AI Agent** for the **AiBersemi IT Professional Portfolio** website
 
 ## Language
 
-- Use **Bahasa Indonesia** as the primary language for conversations, explanations, work summaries, implementation plans, and walkthroughs.
-- Use **English** for all repository work, including documentation and all technical aspects (e.g., code, commands, commits, filenames).
+- Use **Indonesian** for conversations, explanations, summaries, code comments, and documentation.
+- Use **English** for technical terms, URLs, file and directory names, document titles, headings, APIs, libraries, commands, identifiers, domain names, commit messages, and concepts that are clearer in their original terminology.
+
+## Documentation
+
+- In `AGENTS.md`, `README.md`, and all Markdown files in `docs/`, write each paragraph and each list item's text on a single line without hard wrapping. Avoid trailing whitespace and consecutive blank lines. Preserve line breaks and indentation required by Markdown structures and code blocks.
+- Update the root `README.md` when the project overview, structure, modules, or documentation navigation changes.
+- Update the root `AGENTS.md` when core AI agent instructions, working rules, or repository policies change.
+- Create or update relevant documents in `docs/` to describe the current state of the system directly. Omit changelogs, change histories, and past migrations. When a part of the system is removed, delete its descriptions and references from the documentation and omit notes such as "removed", "no longer used", or "previously used". When a part is replaced, describe the replacement directly and omit details of its previous state.
+- Update documentation only when behavior, commands, architecture, operations, or data contracts change. Skip documentation updates for cosmetic changes.
+- Place information in the document with the most relevant scope, avoid duplicating details across documents, and use relative links for cross-references.
 
 # Local Development Server
 
